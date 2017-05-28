@@ -8,8 +8,7 @@ a programação em Python de um [Neato](https://www.neatorobotics.com/) que dese
 seguindo o caminho dos traços da imagem com uma canetinha acoplada na sua parte inferior.
 
 Nosso robô foi carinhosamente apelidado de Cheneato em homenagem ao Lucas, integrante   
-do grupo, juntando seu sobrenome ao nome da famosa empresa de robótica que desenvolve   
-o modelo que estamos usando. 
+do grupo, juntando seu sobrenome ao nome da empresa de robótica que desenvolve   
+o modelo que estamos usando.
 
-Esta página será atualizada com o andamento do nosso projeto, imagens, vídeos, curiosidades   
-e referências interessantes.
+![Robô utilizado](https://ibb.co/j6nqCa)
