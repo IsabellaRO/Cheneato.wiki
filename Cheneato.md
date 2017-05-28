@@ -12,3 +12,4 @@ do grupo, juntando seu sobrenome ao nome da empresa de robótica que desenvolve
 o modelo que estamos usando.
 
 ![Robô utilizado]([Imgur](http://i.imgur.com/B2i27Si.jpg))
+[Imgur](http://i.imgur.com/B2i27Si.jpg)
