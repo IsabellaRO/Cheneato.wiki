@@ -20,4 +20,4 @@ Nosso robô foi carinhosamente apelidado de Cheneato, juntando o sobrenome de Lu
 ## Objetivos
 
 O objetivo principal deste projeto foi aplicar os conhecimentos como a programação de robôs utilizando a biblioteca [Rospy](http://wiki.ros.org/rospy) do [Python](https://www.python.org/), utilização da biblioteca [OpenCV](http://opencv.org/) para edição e tratamento de imagens, programação lógica ([Prolog](https://en.wikipedia.org/wiki/Prolog#Programming_in_Prolog)) utilizada principalmente em inteligências artificiais, conhecimentos em machine learning, adquiridos ao longo do curso, realizando um projeto com um tema mais aberto em relação aos outros do semestre.
-Escolhemos então utilizar o robô Neato, já utilizado anteriormente, usando a biblioteca Rospy e OpenCV.
+Escolhemos então utilizar o robô Neato, já utilizado anteriormente, programando em python utilizando as a bibliotecas Rospy e OpenCV.
