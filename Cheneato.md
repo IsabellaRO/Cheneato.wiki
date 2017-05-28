@@ -19,4 +19,4 @@ o modelo que estamos usando.
 
 
 
-[img]http://i.imgur.com/B2i27Si.jpg[/img]
+http://i.imgur.com/B2i27Si.jpg[/img]
