@@ -11,7 +11,7 @@ a programação em Python de um [Neato](https://www.neatorobotics.com/) que rece
 Nosso robô foi carinhosamente apelidado de Cheneato, juntando o sobrenome de Lucas Chen ao nome da empresa de robótica que desenvolve o modelo que foi utilizado.
 
 
-![https://raw.githubusercontent.com/IsabellaRO/Cheneato/master/20170515_140205.jpg](robo)
+![Cheneato/20170515_140205.jpg](ssss)
 
 
 
