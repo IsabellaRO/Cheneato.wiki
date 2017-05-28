@@ -1,6 +1,8 @@
 # Cheneato, o robô desenhista!
 
-**Olá visitante da nossa wiki!**  
+**Olá visitante da nossa wiki!**
+
+## Introdução
 
 Somos Isabella Oliveira, Lucas Chen e Vitória Camilo, alunos de Engenharia da Computação  
 do [Insper](http://insper.edu.br) e desenvolvemos para o projeto final da disciplina de Robótica Computacional,   
@@ -27,3 +29,6 @@ http://i.imgur.com/B2i27Si.jpg[/img]
 
 
 
+## Objetivos
+
+O objetivo principal deste projeto foi aplicar os conhecimentos relacionados à programação de robôs utilizando as biblioteca Rospy do Python adquiridos ao longo do curso, realizando um projeto com um tema mais livre em relação aos outros do semestre.
