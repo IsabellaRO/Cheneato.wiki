@@ -31,4 +31,4 @@ http://i.imgur.com/B2i27Si.jpg[/img]
 
 ## Objetivos
 
-O objetivo principal deste projeto foi aplicar os conhecimentos relacionados à programação de robôs utilizando as biblioteca Rospy do Python adquiridos ao longo do curso, realizando um projeto com um tema mais livre em relação aos outros do semestre.
+O objetivo principal deste projeto foi aplicar os conhecimentos como a programação de robôs utilizando a biblioteca [Rospy](http://wiki.ros.org/rospy) do [Python](https://www.python.org/), utilização da biblioteca [OpenCV](http://opencv.org/) para edição e tratamento de imagens, adquiridos ao longo do curso, realizando um projeto com um tema mais livre em relação aos outros do semestre.
