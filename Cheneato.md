@@ -11,4 +11,4 @@ Nosso robô foi carinhosamente apelidado de Cheneato em homenagem ao Lucas, inte
 do grupo, juntando seu sobrenome ao nome da empresa de robótica que desenvolve   
 o modelo que estamos usando.
 
-![Robô utilizado](http://imgur.com/a/DdyVk)
+![Robô utilizado](http://imgur.com/0AG4OCG)
