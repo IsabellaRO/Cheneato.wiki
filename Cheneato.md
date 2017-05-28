@@ -31,4 +31,5 @@ http://i.imgur.com/B2i27Si.jpg[/img]
 
 ## Objetivos
 
-O objetivo principal deste projeto foi aplicar os conhecimentos como a programação de robôs utilizando a biblioteca [Rospy](http://wiki.ros.org/rospy) do [Python](https://www.python.org/), utilização da biblioteca [OpenCV](http://opencv.org/) para edição e tratamento de imagens, adquiridos ao longo do curso, realizando um projeto com um tema mais livre em relação aos outros do semestre.
+O objetivo principal deste projeto foi aplicar os conhecimentos como a programação de robôs utilizando a biblioteca [Rospy](http://wiki.ros.org/rospy) do [Python](https://www.python.org/), utilização da biblioteca [OpenCV](http://opencv.org/) para edição e tratamento de imagens, programação lógica ([Prolog](https://en.wikipedia.org/wiki/Prolog#Programming_in_Prolog)) utilizada principalmente em inteligências artificiais, conhecimentos em machine learning, adquiridos ao longo do curso, realizando um projeto com um tema mais aberto em relação aos outros do semestre.
+Escolhemos então utilizar o robô Neato, já utilizado anteriormente, usando a biblioteca Rospy e OpenCV.
