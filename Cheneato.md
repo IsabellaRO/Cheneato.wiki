@@ -11,7 +11,7 @@ Nosso robô foi carinhosamente apelidado de Cheneato em homenagem ao Lucas, inte
 do grupo, juntando seu sobrenome ao nome da empresa de robótica que desenvolve   
 o modelo que estamos usando.
 
-<blockquote class="imgur-embed-pub" lang="en" data-id="B2i27Si"><a href="//imgur.com/B2i27Si">View post on imgur.com</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+<blockquote class="imgur-embed-pub" lang="en" data-id="B2i27Si"><a href="//imgur.com/B2i27Si">View post on imgur.com</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>![<blockquote class="imgur-embed-pub" lang="en" data-id="B2i27Si"><a href="//imgur.com/B2i27Si">View post on imgur.com</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>](robo)
 
 
 
