@@ -12,10 +12,10 @@ Nosso robô foi carinhosamente apelidado de Cheneato, juntando o sobrenome de Lu
 
 
 
-![Robô](https://github.com/IsabellaRO/Cheneato/blob/master/20170515_140205.jpg)
+![Robô](https://github.com/IsabellaRO/Cheneato/blob/master/imagens/20170515_140205.jpg)
 
 
-![Desenhos feitos pelo robô](https://github.com/IsabellaRO/Cheneato/blob/master/20170526_152445.jpg)
+![Desenhos feitos pelo robô](https://github.com/IsabellaRO/Cheneato/blob/master/imagens/20170526_152445.jpg)
 
 ## Objetivos
 
