@@ -35,6 +35,10 @@ Quando tratando do robô físico obter um resultado favorável ficou mais difíc
 
 ![Contorno](https://github.com/IsabellaRO/Cheneato/blob/master/imagens/contorno.png)
 
+### Simulador e mapa no software Rviz
+
+![Mapa](https://github.com/IsabellaRO/Cheneato/blob/master/imagens/mapa.png)
+
 ## Conclusão
 
 Operar com imagens tiradas da internet foi um grande desafio e trabalhar com o robô real também, mas ficamos contentes em ver os resultados finais da última implementação da função que tratava dos contornos das imagens e o resultado obtido com o simulador.
