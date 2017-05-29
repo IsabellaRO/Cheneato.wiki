@@ -27,7 +27,12 @@ Escolhemos então utilizar o robô Neato, já utilizado anteriormente, programan
 Utilizando os softwares Gazebo e Rviz para simular o robô com o Ubuntu e acertando os dados de coordenadas e orientação do contorno da imagem obtido através de funções da OpenCV e transmitidos ao robô com com os tópicos do ROS, conseguimos boas aproximações dos desenhos. 
 Quando tratando do robô físico obter um resultado favorável ficou mais difícil, visto que a posição da caneta (acoplada na parte traseira do Neato) só permitia que ele fizesse curvas formando linhas arredondadas, impossibilitando, por exemplo, que ele traçasse um quadrado. A dificuldade em adequar o tamanho do mapa e a escala dos pontos também foi um obstáculo.
 
+### Imagem de pássaro retirada da internet
+
 ![Desenho](https://github.com/IsabellaRO/Cheneato/blob/master/imagens/passaro.jpg)
+
+### Contorno obtido com o código
+
 ![Contorno](https://github.com/IsabellaRO/Cheneato/blob/master/imagens/contorno.png)
 
 ## Conclusão
