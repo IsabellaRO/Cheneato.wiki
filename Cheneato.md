@@ -12,7 +12,7 @@ Nosso robô foi carinhosamente apelidado de Cheneato, juntando o sobrenome de Lu
 
 
 
-![Robô][rotate(180)](https://github.com/IsabellaRO/Cheneato/blob/master/20170515_140205.jpg)
+![Robô](https://github.com/IsabellaRO/Cheneato/blob/master/20170515_140205.jpg)
 
 
 ![Desenhos feitos pelo robô](https://github.com/IsabellaRO/Cheneato/blob/master/20170526_152445.jpg)
@@ -21,3 +21,12 @@ Nosso robô foi carinhosamente apelidado de Cheneato, juntando o sobrenome de Lu
 
 O objetivo principal deste projeto foi aplicar os conhecimentos como a programação de robôs utilizando a biblioteca [Rospy](http://wiki.ros.org/rospy) do [Python](https://www.python.org/), utilização da biblioteca [OpenCV](http://opencv.org/) para edição e tratamento de imagens, programação lógica ([Prolog](https://en.wikipedia.org/wiki/Prolog#Programming_in_Prolog)) utilizada principalmente em inteligências artificiais, conhecimentos em machine learning, adquiridos ao longo do curso, realizando um projeto com um tema mais aberto em relação aos outros do semestre.
 Escolhemos então utilizar o robô Neato, já utilizado anteriormente, programando em Python utilizando as a bibliotecas Rospy e OpenCV.
+
+## Resultados
+
+Utilizando os softwares Gazebo e Rviz para simular o robô com o Ubuntu e acertando os dados de coordenadas e orientação do contorno da imagem obtido através de funções da OpenCV e transmitidos ao robô com com os tópicos do ROS, conseguimos boas aproximações dos desenhos. 
+Quando tratando do robô físico obter um resultado favorável ficou mais difícil, visto que a posição da caneta (acoplada na parte traseira do Neato) só permitia que ele fizesse curvas formando linhas arredondadas, impossibilitando, por exemplo, que ele traçasse um quadrado. A dificuldade em adequar o tamanho do mapa e a escala dos pontos também foi um obstáculo.
+
+## Conclusão
+
+Operar com imagens tiradas da internet foi um grande desafio e trabalhar com o robô real também, mas ficamos contentes em ver os resultados finais da última implementação da função que tratava dos contornos das imagens e o resultado obtido com o simulador.
