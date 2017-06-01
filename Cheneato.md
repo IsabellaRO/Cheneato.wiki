@@ -8,7 +8,7 @@ Somos Isabella Oliveira, Lucas Chen e Vitória Camilo, alunos de Engenharia da C
 do [Insper](http://insper.edu.br) e desenvolvemos para o projeto final da disciplina de Robótica Computacional,   
 a programação em Python de um [Neato](https://www.neatorobotics.com/) que recebe e desenha imagens enviadas à ele, seguindo o caminho dos traços da imagem com uma canetinha acoplada na sua parte inferior.
 
-Nosso robô foi carinhosamente apelidado de Cheneato, juntando o sobrenome de Lucas Chen ao nome da empresa de robótica que desenvolve o modelo que foi utilizado.
+Nosso robô foi carinhosamente apelidado de Cheneato, unindo o sobrenome de Lucas Chen ao nome da empresa de robótica que desenvolve o modelo que foi utilizado.
 
 
 
